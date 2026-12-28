@@ -2,7 +2,7 @@
 Mini project for Agile practical
 This project is developed as part of Agile practical assignment to understand team collaboration and version control
 
-##Team Members
+## Team Members
 
 - Student A
 - Student B
@@ -14,6 +14,6 @@ This project is developed as part of Agile practical assignment to understand te
 - Agile Board
 - Markdown
 
-##Branching Stratergy
+## Branching Stratergy
 - main: stable code
 - feature branches: individual feature
